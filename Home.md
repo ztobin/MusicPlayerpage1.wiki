@@ -5,4 +5,6 @@ Welcome to the MusicPlayerpage1 wiki!
 # Week 2 Feb 8
 
 # Week 3 Feb 17
-![](https://github.com/Eric82/FinalProject/blob/master/Website/black-and-white-rain.jpg)
+I worked on getting the camera to camera
+![](https://github.com/DRAGONBALLER/SGCapstone/blob/master/firstCap.JPG)
+This is my screen cap for this week
